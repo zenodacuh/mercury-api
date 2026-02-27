@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+aiohttp
+playwright
+pydantic
+# Optional but useful for logging/debug
+python-dotenv
